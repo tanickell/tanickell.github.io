@@ -19,11 +19,14 @@ continue my education as I pursue an advanced degree in computer engineering.
 ## Links
 
 * [LinkedIn](https://www.linkedin.com/in/tim-n-77772a2a9/)
+* [GitHub](https://github.com/tanickell)
 
-
+<!--
 # GitHub User Profile: tanickell
 
 ##  Profile Link: [tanickell](https://github.com/tanickell) URL: https://github.com/tanickell
+
+-->
 
 ### Hi there, and welcome to my GitHub profile page!👋
 
